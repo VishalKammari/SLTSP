@@ -1,12 +1,4 @@
-import pyttsx3
+import requests
+from playsound import playsound
 
-engine = pyttsx3.init('sapi5')
-voices = engine.getProperty('voices')
-
-for v in voices:
-    print(v.id)
-    engine.setProperty('voice', v.id)
-    engine.say("Testing voice")
-    engine.runAndWait()
-
-engine.stop()
+print("Imports working")
